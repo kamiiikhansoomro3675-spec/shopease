@@ -1,0 +1,83 @@
+body {
+    font-family: Arial;
+    margin: 0;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background: #1A73E8;
+    color: white;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+.hero {
+    text-align: center;
+    padding: 50px;
+    background: #eee;
+}
+
+.btn {
+    background: #1A73E8;
+    color: white;
+    padding: 10px 20px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.filters {
+    padding: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.detail {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.detail img {
+    width: 300px;
+}
+
+.cart-item {
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+input, textarea {
+    margin: 10px 0;
+    padding: 10px;
+}
